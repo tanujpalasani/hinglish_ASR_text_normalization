@@ -1,0 +1,24 @@
+Total Disaster Samples found: 17
+Exact Matches: 0
+
+================================================================================
+EXACT MATCH DISASTER SENTENCES
+================================================================================
+No exact matches found.
+
+================================================================================
+CLOSE MATCHES (Ignoring punctuation)
+================================================================================
+Input:      temporary mobile clinic required remote hamlet no access
+Target:     temporary mobile clinic required. remote hamlet no access.
+Prediction: temporary mobile clinic required remote hamlet no access
+--------------------------------------------------
+Input:      police station damage hua criminals bhaag gaye
+Target:     police station damage hua. criminals bhaag gaye.
+Prediction: police station damage hua criminals bhaag gaye
+--------------------------------------------------
+Input:      hamare gaon me ration khatam ho gaya assistance bhejo
+Target:     hamare gaon mein ration khatam ho gaya. assistance bhejo.
+Prediction: hamare gaon mein ration khatam ho gaya assistance bhejo
+--------------------------------------------------
+Total Close Matches found: 3

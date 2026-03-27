@@ -1,0 +1,333 @@
+Total Test Samples: 1071
+Correct Predictions: 324
+Accuracy: 30.25%
+
+================================================================================
+CORRECTLY PREDICTED SENTENCES
+================================================================================
+Noisy Input                                        | Ground Truth / Prediction                         
+----------------------------------------------------------------------------------------------------
+im indian                                          | i am indian                                       
+u r doing engineering                              | you are doing engineering                         
+tere ko hindi nahi aata                            | tere ko hindi nahin aata                          
+abhi here as well                                  | abhee here as well                                
+please ab mt krna                                  | please ab mat karana                              
+from where in indi                                 | from where in india                               
+jst found u                                        | just found you                                    
+ok sure baby                                       | okay sure baby                                    
+im 22                                              | i am 22                                           
+havent u heard ravindra jadeja                     | havent you heard ravindra jadeja                  
+i make ur mood na lets make me a press na          | i make your mood na lets make me a press na       
+kya kr skte hain                                   | kya kar sakate hain                               
+well i dont know who are you but i can say that u r superb | well i dont know who are you but i can say that you are superb
+mujeh nahi                                         | mujhe nahin                                       
+hii name please                                    | hi name please                                    
+jst dont go                                        | just dont go                                      
+to kuch kha lo na                                  | to kuchh kha lo na                                
+how u know hindi                                   | how you know hindi                                
+ok i found you                                     | okay i found you                                  
+mujhe bhi yrr                                      | mujhe bhee yaar                                   
+i want frd                                         | i want friend                                     
+who are yu                                         | who are you                                       
+is that ok                                         | is that okay                                      
+ke iam a boy                                       | ke i am a boy                                     
+btao meaning                                       | batao meaning                                     
+m frm mars                                         | i am from mars                                    
+mere se acha nai hoga                              | mere se achchha nahin hoga                        
+your name fb name                                  | your name facebook name                           
+u use insta                                        | you use instagram                                 
+srry shubh                                         | sorry shubh                                       
+ab dil likh ni sakta na                            | ab dil likh nahin sakata na                       
+maza kro phir                                      | maza karo phir                                    
+can i have ur                                      | can i have your                                   
+u r pradeep                                        | you are pradeep                                   
+abhi to kar raha hu                                | abhee to kar raha hu                              
+mera naam shahzad hai apka                         | mera naam shahzad hai aapaka                      
+busy ho kya bhai                                   | busy ho kya bhaee                                 
+age kya hai teri                                   | age kya hai teree                                 
+oo my mistake sorry                                | oh my mistake sorry                               
+welcome thn                                        | welcome then                                      
+ur nme plx                                         | your name please                                  
+what is ur full name                               | what is your full name                            
+like can we knw each other why we talk on this money matter | like can we know each other why we talk on this money matter
+now i have started doubting u infact               | now i have started doubting you infact            
+jyada late ho gaya dinner aapka                    | jyaada late ho gaya dinner aapaka                 
+then whats wrong in telling ur name                | then what is wrong in telling your name           
+should i leave ur chat                             | should i leave your chat                          
+jst now u skipped me                               | just now you skipped me                           
+ab yahi chat ko dekh lo                            | ab yahee chat ko dekh lo                          
+hell ohh                                           | hell oh                                           
+what is frnd finder                                | what is friend finder                             
+aise hi                                            | aise hee                                          
+mujhe send nhi hoga                                | mujhe send nahin hoga                             
+ohh now just let me do something                   | oh now just let me do something                   
+can i send a msg just wait for a while             | can i send a message just wait for a while        
+nt at all                                          | not at all                                        
+ni mei bhi krti hun                                | nahin mein bhee karatee hoon                      
+do u have instagram                                | do you have instagram                             
+i hve nothing for ask                              | i have nothing for ask                            
+launda hi hun                                      | launda hee hoon                                   
+can u send ur pic                                  | can you send your picture                         
+wht uhh doing in studies                           | what you doing in studies                         
+tu chaki hai                                       | too chaki hai                                     
+i am watching tv                                   | i am watching television                          
+fir tu                                             | phir too                                          
+ok poora naam                                      | okay poora naam                                   
+aap pehle hi jaa rhe ho                            | aap pahale hee ja rahe ho                         
+koi ladki nai h                                    | koee ladakee nahin hai                            
+ya fb pe request bhejo                             | ya facebook pe request bhejo                      
+now i can say u r smart                            | now i can say you are smart                       
+ho me ahmedabad se                                 | ho mein ahmedabad se                              
+jst one second                                     | just one second                                   
+ab tak kitni baar kiya hai                         | ab tak kitanee baar kiya hai                      
+i spread ur leg sit between them                   | i spread your leg sit between them                
+yeah i knw                                         | yeah i know                                       
+baat karni he                                      | baat karanee he                                   
+thankss bro                                        | thanks brother                                    
+bhai beach hai aas paas                            | bhaee beach hai aas paas                          
+n u can try for meee                               | and you can try for me                            
+its nt in use                                      | its not in use                                    
+btw soni is my real sisters name                   | by the way soni is my real sisters name           
+ye l love you log ko jaane ke bola kro             | ye l love you log ko jaane ke bola karo           
+nhi krna baat                                      | nahin karana baat                                 
+akash ur                                           | akash your                                        
+yaa nhi                                            | ya nahin                                          
+delhi sey ha ya england sey                        | delhi se hai ya england se                        
+kuch naram desh ke bhi hote                        | kuchh naram desh ke bhee hote                     
+oh so u telling me u r hard then                   | oh so you telling me you are hard then            
+tum btao                                           | tum batao                                         
+to duty ni hai                                     | to duty nahin hai                                 
+wts ur nme                                         | what is your name                                 
+very glad at last found a girl yrr                 | very glad at last found a girl yaar               
+ap kon                                             | aap kon                                           
+cool baby or bata life me kya chl raha he          | cool baby aur bata life mein kya chal raha he     
+koi ladki nhi                                      | koee ladakee nahin                                
+is this ur name                                    | is this your name                                 
+daya kuch to hai                                   | daya kuchh to hai                                 
+how ur app works                                   | how your application works                        
+tum ladki hai bolkee                               | tum ladakee hai bolkee                            
+ohh wow                                            | oh wow                                            
+its by mistake num                                 | its by mistake number                             
+hi ur name                                         | hi your name                                      
+pls any stills                                     | please any stills                                 
+late ho gya                                        | late ho gaya                                      
+maze krne ke liye                                  | maze karane ke lie                                
+no u didnt                                         | no you didnt                                      
+bt u r nt                                          | but you are not                                   
+fb pe bhai                                         | facebook pe bhaee                                 
+tekko bhi bhai                                     | tekko bhee bhaee                                  
+insta ka                                           | instagram ka                                      
+akash urs                                          | akash yours                                       
+sorry ye pic allow ni karte                        | sorry ye picture allow nahin karate               
+plz reply                                          | please reply                                      
+haan kuch had tak                                  | haan kuchh had tak                                
+real name kya hai tumhara                          | real name kya hai tumhaara                        
+ohh kiska vanch                                    | oh kisaka vanch                                   
+so thats 2 bodies burried somewhere around here    | so thats two bodies burried somewhere around here 
+i miss u rohini                                    | i miss you rohini                                 
+ladki ban k baat kr raha tha                       | ladakee ban ke baat kar raha tha                  
+dekhega tu bhi                                     | dekhega too bhee                                  
+mohabbat karna he                                  | mohabbat karana he                                
+apna number toh de do                              | apana number toh de do                            
+are bhai bhai bhai                                 | are bhaee bhaee bhaee                             
+maine phle pucha                                   | mainne pahale poochha                             
+arey yaar                                          | are yaar                                          
+told u na                                          | told you na                                       
+u knw its my dream tht at once i also met dhoni    | you know its my dream that at once i also met dhoni
+ok uncleu r boring                                 | okay uncle you are boring                         
+send me friend request on fb                       | send me friend request on facebook                
+whatsapp number i asked fr                         | whatsapp number i asked for                       
+nt intrstd                                         | not interested                                    
+are u south indian or for job u r residing at chennai | are you south indian or for job you are residing at chennai
+bhai ladke hi hain                                 | bhaee ladake hee hain                             
+can i know ur name                                 | can i know your name                              
+koi ni bhai                                        | koee nahin bhaee                                  
+ok i m doing job in pharma sector                  | okay i am doing job in pharma sector              
+yaha tk aa gye                                     | yahaan tak aa gae                                 
+jldi laaa                                          | jaldee la                                         
+mujhe pata tha tum ladke ho                        | mujhe pata tha tum ladake ho                      
+dekhte hai kaha tak jayegi                         | dekhate hai kaha tak jaegee                       
+okk like that                                      | okay like that                                    
+anamika have u slept                               | anamika have you slept                            
+n i m biting on ur back                            | and i am biting on your back                      
+khada hota h na tumhara                            | khada hota hai na tumhaara                        
+abe chl                                            | abe chal                                          
+soja tu bhi                                        | soja too bhee                                     
+par koi nai                                        | par koee nahin                                    
+u vandhana                                         | you vandhana                                      
+ur name plssss                                     | your name please                                  
+soo whts ur name                                   | so what is your name                              
+yeah gud                                           | yeah good                                         
+yahi to baat hai                                   | yahee to baat hai                                 
+i dont knw that                                    | i dont know that                                  
+cn i ask uh one thing                              | can i ask you one thing                           
+haan bol ke hope ni denge                          | haan bol ke hope nahin denge                      
+yr plzz muje decent wala pyar dona plzz            | yaar please mujhe decent vaala pyaar dona please  
+btw tell me hotdog or doughnut                     | by the way tell me hotdog or doughnut             
+fyn hw r u                                         | fine how are you                                  
+ohh for what                                       | oh for what                                       
+utkarsh and u                                      | utkarsh and you                                   
+aaja tooo                                          | aaja too                                          
+and uuh                                            | and you                                           
+i m not ur di now call me mayank                   | i am not your di now call me mayank               
+im from hamirpur himachal pradesh                  | i am from hamirpur himachal pradesh               
+ohh nice to talk to you                            | oh nice to talk to you                            
+all gud                                            | all good                                          
+bhai tu bhi ladka dekhe                            | bhaee too bhee ladaka dekhe                       
+n urs                                              | and yours                                         
+u frm gujarat                                      | you from gujarat                                  
+tu bhai h mera                                     | too bhaee h mera                                  
+a frnd in need is a frnd indeed                    | a friend in need is a friend indeed               
+ab type kar diya to reply ni                       | ab type kar diya to reply nahin                   
+itna ni chalega                                    | itana nahin chalega                               
+wht u study                                        | what you study                                    
+are u there megha                                  | are you there megha                               
+sikh gye tum                                       | sikh gae tum                                      
+im quite a traveller                               | i am quite a traveller                            
+my name iss sumitn my graduation completed         | my name is sumitn my graduation completed         
+im student in andhra                               | i am student in andhra                            
+give me ur whatsapp no will text u there           | give me your whatsapp number will text you there  
+so u r senior juat in years of college             | so you are senior juat in years of college        
+n r u frm kolkata only                             | and are you from kolkata only                     
+actually i hear tht                                | actually i hear that                              
+msg aa gya                                         | message aa gaya                                   
+r u on insta                                       | are you on instagram                              
+jao apni smartness apni gaand me daal lo           | jao apanee smartness apanee gaand mein daal lo    
+ok chalo bye                                       | okay chalo bye                                    
+ok tell your name                                  | okay tell your name                               
+oh nice name yrr                                   | oh nice name yaar                                 
+im from lucknow                                    | i am from lucknow                                 
+no repliess n u called me boring                   | no replies and you called me boring               
+u knw what i am a counselor nd psychologist        | you know what i am a counselor and psychologist   
+ohh why                                            | oh why                                            
+aapka kya chl rha hai                              | aapaka kya chal raha hai                          
+you have a point but we r strangers and dont know each other | you have a point but we are strangers and dont know each other
+fb me kis name se ho                               | facebook mein kis name se ho                      
+ok you are in final year                           | okay you are in final year                        
+the moment the pic hits my cell                    | the moment the picture hits my cell               
+noida nd u                                         | noida and you                                     
+where arw you from                                 | where are you from                                
+hv had days when only friends existed              | have had days when only friends existed           
+delhi n ur name                                    | delhi and your name                               
+hellowhts ur name                                  | hello what is your name                           
+ohh damn                                           | oh damn                                           
+amlan nd ur                                        | amlan and your                                    
+im from culcutta                                   | i am from culcutta                                
+yaar i ok                                          | yaar i okay                                       
+aur mai ladki                                      | aur main ladakee                                  
+aree kahan baitha hai                              | are kahaan baitha hai                             
+soo frm where r u                                  | so from where are you                             
+em jst askng to knw                                | i am just asking to know                          
+jab uth jao to msg kar dena                        | jab uth jao to message kar dena                   
+yes but now i hav uninstalled                      | yes but now i have uninstalled                    
+yahi h                                             | yahee h                                           
+gf ka chakkar hai kya                              | girlfriend ka chakkar hai kya                     
+hey im using this first time                       | hey i am using this first time                    
+yr humor bada sahi hota hai                        | yaar humor bada sahee hota hai                    
+nops if u want to talk here then ok otherwise i will left | nops if you want to talk here then okay otherwise i will left
+tera to complete ho gya hoga na                    | tera to complete ho gaya hoga na                  
+messenger pe msg krenge                            | messenger pe message karenge                      
+so niraj where u from                              | so niraj where you from                           
+thts true                                          | thats true                                        
+mai late se karti                                  | main late se karatee                              
+noo but ranvir sungh is good i guess               | no but ranvir sungh is good i guess               
+im gita                                            | i am gita                                         
+nhi krni baat                                      | nahin karanee baat                                
+i got gud sense of humor                           | i got good sense of humor                         
+wht r u doing in hindi kya kar rhe ho              | what are you doing in hindi kya kar rahe ho       
+mere college me 20 mb wala hai                     | mere college mein 20 mb vaala hai                 
+mujhe nahin dekhna                                 | mujhe nahin dekhana                               
+im not sending pics                                | i am not sending pictures                         
+oh akshita where r u from                          | oh akshita where are you from                     
+im from jamshedpur                                 | i am from jamshedpur                              
+ok listen                                          | okay listen                                       
+btao kuch yrr                                      | batao kuchh yaar                                  
+ankit n ur                                         | ankit and your                                    
+hii m                                              | hi m                                              
+saurav nd u                                        | saurav and you                                    
+my i know ur name                                  | my i know your name                               
+hardwell and urs                                   | hardwell and yours                                
+bhai same                                          | bhaee same                                        
+krna tha                                           | karana tha                                        
+apart from being a prosti i am giving u respect because u r a girl | apart from being a prosti i am giving you respect because you are a girl
+acha aage future ka kya socha hai                  | achchha aage future ka kya socha hai              
+im hari                                            | i am hari                                         
+mujhe pta hai mai hi hu reason                     | mujhe pata hai main hee hu reason                 
+whithout even knowing u properly                   | whithout even knowing you properly                
+tum apna bhejo                                     | tum apana bhejo                                   
+tum btao apni                                      | tum batao apanee                                  
+ok fb p ho                                         | okay facebook p ho                                
+u can send me req                                  | you can send me request                           
+okk then                                           | okay then                                         
+wht abt u                                          | what about you                                    
+bt wat if i lost u                                 | but what if i lost you                            
+kahan chal gaya bhai                               | kahaan chal gaya bhaee                            
+u use whatsapp right                               | you use whatsapp right                            
+ok so relaxing a bit                               | okay so relaxing a bit                            
+ok then                                            | okay then                                         
+i have ababy brother                               | i have a baby brother                             
+aap kya ho ldka ya ldki                            | aap kya ho ladaka ya ladakee                      
+im vivek                                           | i am vivek                                        
+im pradeep                                         | i am pradeep                                      
+dont run ok                                        | dont run okay                                     
+kaha hote abhi                                     | kaha hote abhee                                   
+what exactly u wanna say in that bengali sentence  | what exactly you wanna say in that bengali sentence
+iam not getting                                    | i am not getting                                  
+if u r from india u will know                      | if you are from india you will know               
+plzz give na                                       | please give na                                    
+hmm you hang out                                   | hm you hang out                                   
+ye lo kr do                                        | ye lo kar do                                      
+hiii guru here                                     | hi guru here                                      
+tu gaya ab                                         | too gaya ab                                       
+let it be noe                                      | let it be no                                      
+wht do u do there                                  | what do you do there                              
+i am frm mumbai babu                               | i am from mumbai babu                             
+wat r u doing                                      | what are you doing                                
+even im                                            | even i am                                         
+kitna hi stop start likh le                        | kitana hee stop start likh le                     
+nahi pehle aap                                     | nahin pahale aap                                  
+nhi aisi                                           | nahin aisee                                       
+hows pune life                                     | how is pune life                                  
+no no its ok                                       | no no its okay                                    
+mere ko lga tha                                    | mere ko laga tha                                  
+whats ur name i forgot                             | what is your name i forgot                        
+kya ho gya re                                      | kya ho gaya re                                    
+im not a guy                                       | i am not a guy                                    
+u told me bhai                                     | you told me bhaee                                 
+that is because u r a simple guy                   | that is because you are a simple guy              
+search kr lena                                     | search kar lena                                   
+so where are you frm                               | so where are you from                             
+deepak i m                                         | deepak i am                                       
+hmm natkaat                                        | hm natkaat                                        
+he like machines nd all                            | he like machines and all                          
+sahi kaha na                                       | sahee kaha na                                     
+there is only 1 profile on fb with my name         | there is only one profile on facebook with my name
+aur batao bhai kaisa h                             | aur batao bhaee kaisa h                           
+ye mat karo wo mat karo                            | ye mat karo vo mat karo                           
+what ur good name                                  | what your good name                               
+your nme please                                    | your name please                                  
+can u send me ur photo                             | can you send me your photo                        
+even ur one reply makes me excited                 | even your one reply makes me excited              
+im gaurab                                          | i am gaurab                                       
+real n ur name                                     | real and your name                                
+sahi bola yr                                       | sahee bola yaar                                   
+tum apni bta do please                             | tum apanee bata do please                         
+i am from delhi but living in rajasthan to pursue btech | i am from delhi but living in rajasthan to pursue bachelor of technology
+par mujhe shak pehle hi ho gaya tha                | par mujhe shak pahale hee ho gaya tha             
+chal bhai better luck next time                    | chal bhaee better luck next time                  
+mee too                                            | me too                                            
+hii name                                           | hi name                                           
+im pallav jain                                     | i am pallav jain                                  
+ohhh great                                         | oh great                                          
+totally agreed wid uh                              | totally agreed with you                           
+jst finding the person                             | just finding the person                           
+where u frm                                        | where you from                                    
+phir bhi ro raha hoon                              | phir bhee ro raha hoon                            
+iam boy                                            | i am boy                                          
+like u rsingle why u dont like boys                | like you are single why you dont like boys        
+dnt think time has gone                            | dont think time has gone                          
+are yaarrrrr                                       | are yaar                                          
+im a student of fashion designing                  | i am a student of fashion designing               
+chatt se                                           | chat se                                           
+after thatwe wont talj                             | after that we wont talj                           
+u can leave ur any contact t details if u wish to continue our chat | you can leave your any contact t details if you wish to continue our chat

@@ -1,0 +1,37 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build/distribution artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs and temp
+*.log
+tmp_*.py
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large model artifacts (use external storage or Git LFS if needed)
+Modeling/Transformer/mt5_hinglish_norm/model.safetensors
+Modeling/Transformer/mt5_hinglish_norm/tokenizer.json
+Modeling/Transformer/mt5_hinglish_norm/pytorch_model.bin
+Modeling/Transformer/mt5_hinglish_norm/*.ckpt
+Modeling/Transformer/mt5_hinglish_norm/checkpoint*/
