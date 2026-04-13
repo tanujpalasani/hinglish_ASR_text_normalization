@@ -7,3 +7,4 @@ accelerate
 evaluate
 sacrebleu
 torch
+streamlit

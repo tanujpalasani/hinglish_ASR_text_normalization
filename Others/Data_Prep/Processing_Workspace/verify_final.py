@@ -1,11 +1,12 @@
 # verify_final.py
 import pandas as pd
-import os
+from pathlib import Path
 
-script_dir = os.path.dirname(os.path.abspath(__file__))
+SCRIPT_DIR = Path(__file__).resolve().parent
+FINAL_DIR = SCRIPT_DIR.parent / "Final_Output"
 
 for fn in ["hinglishNorm_final.csv","train.csv","val.csv","test.csv"]:
-    file_path = os.path.join(script_dir, fn)
+    file_path = FINAL_DIR / fn
     df = pd.read_csv(file_path)
     print(f"\n{fn} -> rows: {len(df)}")
     print(" sample 5:")

@@ -1,17 +1,19 @@
 import torch
-from transformers import MT5ForConditionalGeneration, MT5TokenizerFast
+from transformers import MT5ForConditionalGeneration, AutoTokenizer
 import sys
+from pathlib import Path
 
 # ---------------------------
 # CONFIG
 # ---------------------------
-MODEL_PATH = "mt5_hinglish_norm"  # Folder where you download the model
+SCRIPT_DIR = Path(__file__).resolve().parent
+MODEL_PATH = SCRIPT_DIR / "mt5_hinglish_norm"
 MAX_LEN = 64
 
 def load_model(model_dir):
     print(f"Loading model from {model_dir}...")
     try:
-        tokenizer = MT5TokenizerFast.from_pretrained(model_dir)
+        tokenizer = AutoTokenizer.from_pretrained(model_dir, use_fast=True)
         model = MT5ForConditionalGeneration.from_pretrained(model_dir)
         
         device = "cuda" if torch.cuda.is_available() else "cpu"

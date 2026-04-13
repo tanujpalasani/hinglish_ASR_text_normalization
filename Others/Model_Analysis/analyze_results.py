@@ -1,10 +1,13 @@
 
 import pandas as pd
 import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
 
 def main():
     try:
-        df = pd.read_csv("mt5_predictions.csv")
+        df = pd.read_csv(SCRIPT_DIR / "mt5_predictions.csv")
     except FileNotFoundError:
         print("mt5_predictions.csv not found. Run eval_mt5.py first.")
         return
@@ -17,7 +20,7 @@ def main():
 
     accuracy = len(correct_predictions) / len(df) * 100
     
-    output_file = "correct_predictions.txt"
+    output_file = SCRIPT_DIR / "correct_predictions.txt"
     with open(output_file, "w", encoding="utf-8") as f:
         f.write(f"Total Test Samples: {len(df)}\n")
         f.write(f"Correct Predictions: {len(correct_predictions)}\n")

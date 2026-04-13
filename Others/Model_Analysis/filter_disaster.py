@@ -2,13 +2,16 @@
 import pandas as pd
 import sys
 import string
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
 
 def remove_punct(s):
     return s.translate(str.maketrans('', '', string.punctuation))
 
 def main():
     try:
-        df = pd.read_csv("mt5_predictions.csv")
+        df = pd.read_csv(SCRIPT_DIR / "mt5_predictions.csv")
     except FileNotFoundError:
         print("mt5_predictions.csv not found.")
         return
@@ -22,7 +25,7 @@ def main():
     
     exact_matches = disaster_df[disaster_df['normalized_clean'] == disaster_df['prediction_clean']]
     
-    output_file = "disaster_matches.txt"
+    output_file = SCRIPT_DIR / "disaster_matches.txt"
     
     with open(output_file, 'w', encoding='utf-8') as f:
         f.write(f"Total Disaster Samples found: {len(disaster_df)}\n")

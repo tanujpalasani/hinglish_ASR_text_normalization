@@ -1,16 +1,19 @@
 import pandas as pd
 import numpy as np
 import torch
-from transformers import MT5ForConditionalGeneration, MT5TokenizerFast
+from transformers import MT5ForConditionalGeneration, AutoTokenizer
 import evaluate
 from tqdm import tqdm
 import sys
+from pathlib import Path
 
 # ---------------------------
 # PATHS
 # ---------------------------
-TEST_PATH  = "../../Data set/Final_Output/test.csv"
-MODEL_PATH = "mt5_hinglish_norm"
+SCRIPT_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = SCRIPT_DIR.parent.parent
+TEST_PATH = PROJECT_ROOT / "Data set" / "Final_Output" / "test.csv"
+MODEL_PATH = SCRIPT_DIR / "mt5_hinglish_norm"
 
 # ---------------------------
 # METRICS
@@ -32,7 +35,7 @@ def main():
     # 2. Load Model
     print(f"Loading model from {MODEL_PATH}...")
     try:
-        tokenizer = MT5TokenizerFast.from_pretrained(MODEL_PATH)
+        tokenizer = AutoTokenizer.from_pretrained(MODEL_PATH, use_fast=True)
         model = MT5ForConditionalGeneration.from_pretrained(MODEL_PATH)
         device = "cuda" if torch.cuda.is_available() else "cpu"
         model = model.to(device)
@@ -92,7 +95,8 @@ def main():
 
     # Save Results
     df['prediction'] = predictions
-    df.to_csv("mt5_predictions.csv", index=False)
+    output_path = SCRIPT_DIR / "mt5_predictions.csv"
+    df.to_csv(output_path, index=False)
     print("Predictions saved to 'mt5_predictions.csv'")
 
 if __name__ == "__main__":

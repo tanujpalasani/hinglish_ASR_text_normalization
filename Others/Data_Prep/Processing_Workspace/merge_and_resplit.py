@@ -1,12 +1,15 @@
 # merge_and_resplit.py
 import pandas as pd
 from sklearn.model_selection import train_test_split
-import os
+from pathlib import Path
 
-# Adjust paths if your files are in subfolders
-script_dir = os.path.dirname(os.path.abspath(__file__))
-BASE_PATH = os.path.join(script_dir, "hinglishNorm_cleaned_fixed.csv")
-EXTRA_PATH = os.path.join(script_dir, "disaster_additions_fixed.csv")
+# Path resolution by folder role
+SCRIPT_DIR = Path(__file__).resolve().parent
+DATASET_DIR = SCRIPT_DIR.parent
+FINAL_DIR = DATASET_DIR / "Final_Output"
+BASE_PATH = SCRIPT_DIR / "hinglishNorm_cleaned_fixed.csv"
+EXTRA_PATH = SCRIPT_DIR / "disaster_additions_fixed.csv"
+FINAL_DIR.mkdir(parents=True, exist_ok=True)
 
 # Load
 base = pd.read_csv(BASE_PATH)
@@ -42,15 +45,15 @@ after = len(combined)
 combined = combined.sample(frac=1, random_state=42).reset_index(drop=True)
 
 # Save full combined dataset
-combined.to_csv(os.path.join(script_dir, "hinglishNorm_final.csv"), index=False)
+combined.to_csv(FINAL_DIR / "hinglishNorm_final.csv", index=False)
 
 # Create new splits 80/10/10
 train, temp = train_test_split(combined, test_size=0.20, random_state=42, shuffle=True)
 val, test = train_test_split(temp, test_size=0.50, random_state=42, shuffle=True)
 
-train.to_csv(os.path.join(script_dir, "train.csv"), index=False)
-val.to_csv(os.path.join(script_dir, "val.csv"), index=False)
-test.to_csv(os.path.join(script_dir, "test.csv"), index=False)
+train.to_csv(FINAL_DIR / "train.csv", index=False)
+val.to_csv(FINAL_DIR / "val.csv", index=False)
+test.to_csv(FINAL_DIR / "test.csv", index=False)
 
 # Print summary
 print(f"Combined rows before dedupe: {before}")

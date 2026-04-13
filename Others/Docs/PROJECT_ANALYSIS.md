@@ -37,7 +37,7 @@
     - remove identity pairs (`noisy == normalized`, case-insensitive),
     - remove extreme lengths (`<2` tokens or `>60` tokens).
 - Feature representation:
-  - Subword tokenization using `MT5TokenizerFast` (SentencePiece-based tokenizer from mT5).
+  - Subword tokenization using `AutoTokenizer` (fast tokenizer backend for mT5 checkpoints).
   - Prefix-conditioned task prompting:
     - training script uses `"normalize: " + input`.
     - inference/eval/UI use `"normalize hinglish sentence to standard text: " + input`.
@@ -54,7 +54,7 @@
 ## 4. Data Details
 
 - Dataset source (public/custom):
-  - Base dataset: `hinglishNorm` corpus (local CSV/JSON assets in `Data set/Raw_Source/`).
+  - Base dataset: `hinglishNorm` corpus (archived in `Others/Data_Prep/Raw_Source/`).
   - Custom augmentation: `disaster_additions.csv` merged into final dataset.
 - Size of dataset:
   - Final combined dataset: 10,710 rows.
@@ -108,7 +108,7 @@
   8. Run post-hoc analysis scripts (correct predictions and disaster-only checks).
   9. Serve inference through Streamlit UI with batch line handling and downloadable outputs.
 - Data flow through the system:
-  - `Data set/Raw_Source/*` -> `Data set/Processing_Workspace/*` -> `Data set/Final_Output/{train,val,test}.csv` -> training/eval/inference scripts -> `Modeling/Transformer/mt5_predictions.csv` + analysis text files -> Streamlit runtime inference.
+  - `Others/Data_Prep/Raw_Source/*` -> `Others/Data_Prep/Processing_Workspace/*` -> `Data set/Final_Output/{train,val,test}.csv` -> training/eval/inference scripts -> `Others/Model_Analysis/mt5_predictions.csv` + analysis text files -> Streamlit runtime inference.
 - Backend + frontend interaction:
   - Frontend: Streamlit app accepts user text input and mode selection.
   - Backend: cached model/tokenizer load, seq2seq generation, diff highlighting, confidence heuristic, and CSV result export.
@@ -129,7 +129,7 @@
   - `sentencepiece`
   - `accelerate`
 - Tools:
-  - Local virtual environments (`venv` / `.venv`)
+  - Local virtual environment (`.venv`)
   - CSV-based artifact pipeline
   - Colab notebooks for training workflow variants (`Run_on_Colab*.ipynb`)
 
@@ -177,10 +177,10 @@
 ## 11. Code Highlights
 
 - Data engineering modules:
-  - `Data set/Processing_Workspace/clean_dataset.py`
-  - `Data set/Processing_Workspace/fix_normalized_case.py`
-  - `Data set/Processing_Workspace/merge_and_resplit.py`
-  - `Data set/Processing_Workspace/verify_final.py`
+  - `Others/Data_Prep/Processing_Workspace/clean_dataset.py`
+  - `Others/Data_Prep/Processing_Workspace/fix_normalized_case.py`
+  - `Others/Data_Prep/Processing_Workspace/merge_and_resplit.py`
+  - `Others/Data_Prep/Processing_Workspace/verify_final.py`
 - Baseline modules:
   - `Modeling/Baseline/baseline_normalizer.py` (regex replacement dictionary and deterministic normalization)
   - `Modeling/Baseline/baseline_eval.py` (custom dynamic-programming WER and exact-match reporting)
@@ -188,7 +188,7 @@
   - `Modeling/Transformer/train_mt5.py` (Hugging Face trainer setup, preprocessing, compute_metrics, checkpoint strategy)
   - `Modeling/Transformer/eval_mt5.py` (batched generation + metrics + prediction artifact output)
   - `Modeling/Transformer/infer_mt5.py` (CLI interactive inference)
-  - `Modeling/Transformer/analyze_results.py` and `filter_disaster.py` (result slicing and domain analysis)
+  - `Others/Model_Analysis/analyze_results.py` and `filter_disaster.py` (result slicing and domain analysis)
 - Application module:
   - `app.py` (cached model load, task-conditioned inference, diff highlighting, confidence heuristics, CSV export UI)
 

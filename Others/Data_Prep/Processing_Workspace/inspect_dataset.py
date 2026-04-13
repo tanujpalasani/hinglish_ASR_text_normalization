@@ -1,9 +1,10 @@
 import pandas as pd
-import os
+from pathlib import Path
 
-# Get the directory where this script is located
-script_dir = os.path.dirname(os.path.abspath(__file__))
-csv_path = os.path.join(script_dir, "hinglishNorm.csv")
+# Path resolution by folder role
+SCRIPT_DIR = Path(__file__).resolve().parent
+RAW_DIR = SCRIPT_DIR.parent / "Raw_Source"
+csv_path = RAW_DIR / "hinglishNorm.csv"
 
 df = pd.read_csv(csv_path)
 print("Rows:", len(df))

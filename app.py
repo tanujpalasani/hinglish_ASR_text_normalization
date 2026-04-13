@@ -1,7 +1,7 @@
 
 import streamlit as st
 import torch
-from transformers import MT5ForConditionalGeneration, MT5TokenizerFast
+from transformers import MT5ForConditionalGeneration, AutoTokenizer
 import os
 import pandas as pd
 import difflib
@@ -113,8 +113,9 @@ def load_model_resources():
     Loads the trained mT5 model and tokenizer from the local directory.
     Uses cached resource to prevent reloading on every interaction.
     """
-    # Define local path relative to the script location
-    MODEL_DIR = os.path.join("Modeling", "Transformer", "mt5_hinglish_norm")
+    # Resolve model path from this file so launching from any cwd still works.
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    MODEL_DIR = os.path.join(base_dir, "Modeling", "Transformer", "mt5_hinglish_norm")
     
     if not os.path.exists(MODEL_DIR):
         st.error(f"Model directory not found at: {MODEL_DIR}")
@@ -123,7 +124,7 @@ def load_model_resources():
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     
     try:
-        tokenizer = MT5TokenizerFast.from_pretrained(MODEL_DIR)
+        tokenizer = AutoTokenizer.from_pretrained(MODEL_DIR, use_fast=True)
         model = MT5ForConditionalGeneration.from_pretrained(MODEL_DIR).to(device)
         model.eval() # Set to evaluation mode
         # Fix for tokenizer regex warning if needed

@@ -1,12 +1,14 @@
 import pandas as pd
-import os
+from pathlib import Path
 
-# Get directory of this script
-script_dir = os.path.dirname(os.path.abspath(__file__))
+# Path resolution by folder role
+SCRIPT_DIR = Path(__file__).resolve().parent
+DATASET_DIR = SCRIPT_DIR.parent
+RAW_DIR = DATASET_DIR / "Raw_Source"
 
 # Define paths
-base_path = os.path.join(script_dir, "hinglishNorm_cleaned.csv")
-extra_path = os.path.join(script_dir, "disaster_additions.csv")
+base_path = SCRIPT_DIR / "hinglishNorm_cleaned.csv"
+extra_path = RAW_DIR / "disaster_additions.csv"
 
 # Load files
 base = pd.read_csv(base_path)
@@ -21,7 +23,7 @@ base["noisy"] = base["noisy"].astype(str).str.lower().str.strip()
 extra["noisy"] = extra["noisy"].astype(str).str.lower().str.strip()
 
 # Save back
-base.to_csv(os.path.join(script_dir, "hinglishNorm_cleaned_fixed.csv"), index=False)
-extra.to_csv(os.path.join(script_dir, "disaster_additions_fixed.csv"), index=False)
+base.to_csv(SCRIPT_DIR / "hinglishNorm_cleaned_fixed.csv", index=False)
+extra.to_csv(SCRIPT_DIR / "disaster_additions_fixed.csv", index=False)
 
 print("Normalized columns successfully lowercased!")

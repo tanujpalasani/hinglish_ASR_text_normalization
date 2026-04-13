@@ -5,10 +5,21 @@ An NLP project for normalizing noisy Hinglish (Romanized Hindi + English) text i
 ## Project Structure
 
 - `app.py`: Streamlit UI for interactive normalization.
-- `Data set/Processing_Workspace/`: cleaning, merge, split, and verification scripts.
 - `Data set/Final_Output/`: final dataset and train/val/test splits.
 - `Modeling/Baseline/`: rule-based baseline + evaluation.
-- `Modeling/Transformer/`: mT5 training, evaluation, inference, and analysis scripts.
+- `Modeling/Transformer/`: mT5 training, evaluation, and inference scripts + model.
+- `Others/`: archived non-runtime files organized by purpose:
+	- `Others/Data_Prep/Raw_Source/`: original raw datasets.
+	- `Others/Data_Prep/Processing_Workspace/`: data preparation scripts and intermediates.
+	- `Others/Model_Analysis/`: analysis scripts and output artifacts.
+	- `Others/Notebooks/`: Colab notebooks.
+	- `Others/Docs/`: additional project documentation.
+
+## Path-Safe Usage (No CWD Confusion)
+
+Run all commands from the project root folder.
+
+Core run files remain in top-level runtime folders. Archived files are under `Others/`.
 
 ## Features
 
@@ -23,15 +34,14 @@ An NLP project for normalizing noisy Hinglish (Romanized Hindi + English) text i
 ### 1. Create and activate environment
 
 ```powershell
-python -m venv venv
-.\venv\Scripts\Activate.ps1
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
 ```
 
 ### 2. Install dependencies
 
 ```powershell
 pip install -r requirements.txt
-pip install streamlit
 ```
 
 ### 3. Run app
@@ -45,22 +55,26 @@ streamlit run app.py
 ### Train mT5
 
 ```powershell
-cd Modeling/Transformer
-python train_mt5.py
+python "Modeling/Transformer/train_mt5.py"
 ```
 
 ### Evaluate mT5
 
 ```powershell
-cd Modeling/Transformer
-python eval_mt5.py
+python "Modeling/Transformer/eval_mt5.py"
+```
+
+### Optional: Run archived analysis scripts
+
+```powershell
+python "Others/Model_Analysis/analyze_results.py"
+python "Others/Model_Analysis/filter_disaster.py"
 ```
 
 ### Run baseline evaluation
 
 ```powershell
-cd Modeling/Baseline
-python baseline_eval.py
+python "Modeling/Baseline/baseline_eval.py"
 ```
 
 ## Notes on Model Artifacts
@@ -82,6 +96,7 @@ Core dependencies in `requirements.txt`:
 - evaluate
 - sacrebleu
 - torch
+- streamlit
 
 ## License
 

@@ -3,23 +3,26 @@ import numpy as np
 from datasets import Dataset, DatasetDict
 from transformers import (
     MT5ForConditionalGeneration,
-    MT5TokenizerFast,
+    AutoTokenizer,
     DataCollatorForSeq2Seq,
     Seq2SeqTrainingArguments,
     Seq2SeqTrainer
 )
 import evaluate
 import torch
+from pathlib import Path
 
 # ---------------------------
 # PATHS
 # ---------------------------
-TRAIN_PATH = "../../Data set/Final_Output/train.csv"
-VAL_PATH   = "../../Data set/Final_Output/val.csv"
-TEST_PATH  = "../../Data set/Final_Output/test.csv"
+SCRIPT_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = SCRIPT_DIR.parent.parent
+TRAIN_PATH = PROJECT_ROOT / "Data set" / "Final_Output" / "train.csv"
+VAL_PATH = PROJECT_ROOT / "Data set" / "Final_Output" / "val.csv"
+TEST_PATH = PROJECT_ROOT / "Data set" / "Final_Output" / "test.csv"
 
 MODEL_NAME = "google/mt5-small"
-OUTPUT_DIR = "mt5_hinglish_norm"
+OUTPUT_DIR = str(SCRIPT_DIR / "mt5_hinglish_norm")
 
 # ---------------------------
 # LOAD DATA
@@ -41,7 +44,7 @@ dataset = DatasetDict({
 # ---------------------------
 # TOKENIZER & MODEL
 # ---------------------------
-tokenizer = MT5TokenizerFast.from_pretrained(MODEL_NAME)
+tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME, use_fast=True)
 model = MT5ForConditionalGeneration.from_pretrained(MODEL_NAME)
 
 # ---------------------------
@@ -56,20 +59,12 @@ def preprocess(batch):
         inputs,
         max_length=MAX_INPUT_LEN,
         truncation=True,
-        padding="max_length"
+        padding="max_length",
+        text_target=batch["target"]
     )
-
-    with tokenizer.as_target_tokenizer():
-        labels = tokenizer(
-            batch["target"],
-            max_length=MAX_TARGET_LEN,
-            truncation=True,
-            padding="max_length"
-        )
-
     model_inputs["labels"] = [
         [(l if l != tokenizer.pad_token_id else -100) for l in label]
-        for label in labels["input_ids"]
+        for label in model_inputs["labels"]
     ]
     return model_inputs
 

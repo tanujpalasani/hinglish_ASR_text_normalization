@@ -1,18 +1,20 @@
 # clean_dataset.py
-import os
 import pandas as pd
 from sklearn.model_selection import train_test_split
+from pathlib import Path
 
-# Path resolution (safe)
-script_dir = os.path.dirname(os.path.abspath(__file__))
-input_path = os.path.join(script_dir, "hinglishNorm.csv")
+# Path resolution by folder role
+SCRIPT_DIR = Path(__file__).resolve().parent
+DATASET_DIR = SCRIPT_DIR.parent
+RAW_DIR = DATASET_DIR / "Raw_Source"
+INPUT_PATH = RAW_DIR / "hinglishNorm.csv"
 
-print("Loading:", input_path)
+print("Loading:", INPUT_PATH)
 # load CSV (robust)
 try:
-    df = pd.read_csv(input_path)
+    df = pd.read_csv(INPUT_PATH)
 except Exception as e:
-    df = pd.read_csv(input_path, encoding='utf-8', engine='python')
+    df = pd.read_csv(INPUT_PATH, encoding='utf-8', engine='python')
 
 print("Initial rows:", len(df))
 
@@ -67,20 +69,20 @@ long_removed = (token_lens > max_tokens).sum()
 df = df[(token_lens >= min_tokens) & (token_lens <= max_tokens)].reset_index(drop=True)
 
 # Save cleaned file
-cleaned_path = os.path.join(script_dir, "hinglishNorm_cleaned.csv")
+cleaned_path = SCRIPT_DIR / "hinglishNorm_cleaned.csv"
 df.to_csv(cleaned_path, index=False)
 
 # Create splits 80/10/10
 train, temp = train_test_split(df, test_size=0.20, random_state=42, shuffle=True)
 val, test = train_test_split(temp, test_size=0.50, random_state=42, shuffle=True)
 
-train.to_csv(os.path.join(script_dir, "train.csv"), index=False)
-val.to_csv(os.path.join(script_dir, "val.csv"), index=False)
-test.to_csv(os.path.join(script_dir, "test.csv"), index=False)
+train.to_csv(SCRIPT_DIR / "train.csv", index=False)
+val.to_csv(SCRIPT_DIR / "val.csv", index=False)
+test.to_csv(SCRIPT_DIR / "test.csv", index=False)
 
 # Report
 print("Cleaning complete.")
-print(f"Removed duplicate pairs: {dupes_before - df.duplicated(subset=['noisy','normalized']).sum() + 0}") 
+print(f"Removed duplicate pairs: {dupes_removed}")
 # (dupes_before - current duplicates (should be 0) approximated)
 print(f"Removed same noisy==normalized rows: {same_removed_count}")
 print(f"Removed short (<{min_tokens}) sentences: {short_removed}")

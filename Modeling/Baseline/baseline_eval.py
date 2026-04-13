@@ -1,6 +1,7 @@
 # baseline_eval.py
 
 import pandas as pd
+from pathlib import Path
 from baseline_normalizer import normalize
 
 def word_error_rate(ref, hyp):
@@ -21,7 +22,11 @@ def word_error_rate(ref, hyp):
             )
     return dp[-1][-1] / max(1, len(r))
 
-df = pd.read_csv("../../Data set/Final_Output/test.csv")
+SCRIPT_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = SCRIPT_DIR.parent.parent
+TEST_PATH = PROJECT_ROOT / "Data set" / "Final_Output" / "test.csv"
+
+df = pd.read_csv(TEST_PATH)
 
 wers = []
 exact = 0
